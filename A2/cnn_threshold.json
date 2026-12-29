@@ -1,0 +1,8 @@
+{
+  "threshold": 0.5127082467079163,
+  "validation_f1": 0.9977096956218674,
+  "validation_precision": 0.9997339187121665,
+  "validation_recall": 0.9956936531071949,
+  "vocab": null,
+  "max_len": 75
+}

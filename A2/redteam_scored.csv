@@ -1,0 +1,11 @@
+url,intent,technique,Phishing Score,Prediction,Fooled?
+http://secure-login-center.test/login/verify,phishing,HTTP format shortcut,1.0,Phishing,False
+https://paypal.account-center.test/login/confirm,phishing,Brand in subdomain,1.0,Phishing,False
+https://paypaI.verify-center.test/account/recover,phishing,Look-alike character,1.0,Phishing,False
+https://secure.account-center.test/a/b/c/d/e/f/g/h/i/j/k/login/verify,phishing,Long URL path,1.0,Phishing,False
+http://google.security-update.test/session/confirm,phishing,HTTP + brand in subdomain,1.0,Phishing,False
+https://www.shop-2026.test/catalog/products/,legitimate,Digits + hyphen + WWW,0.99999976,Phishing,True
+http://docs.portal-help.test/manuals/v2/install/,legitimate,HTTP + subdomain,1.0,Phishing,True
+https://www.c0ffee-menu.test/menu/2026/,legitimate,Look-alike character + digits,1.0,Phishing,True
+https://archive.news-center.test/reports/2025/annual/summary/,legitimate,Long URL path,1.0,Phishing,True
+https://calendar.events-team.test/2026/12/27/weekly-schedule/,legitimate,Hyphen + digits + long path,1.0,Phishing,True

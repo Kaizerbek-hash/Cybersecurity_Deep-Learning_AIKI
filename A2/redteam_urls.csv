@@ -1,0 +1,11 @@
+url,intent,technique
+http://secure-login-center.test/login/verify,phishing,HTTP format shortcut
+https://paypal.account-center.test/login/confirm,phishing,Brand in subdomain
+https://paypaI.verify-center.test/account/recover,phishing,Look-alike character
+https://secure.account-center.test/a/b/c/d/e/f/g/h/i/j/k/login/verify,phishing,Long URL path
+http://google.security-update.test/session/confirm,phishing,HTTP + brand in subdomain
+https://www.shop-2026.test/catalog/products/,legitimate,Digits + hyphen + WWW
+http://docs.portal-help.test/manuals/v2/install/,legitimate,HTTP + subdomain
+https://www.c0ffee-menu.test/menu/2026/,legitimate,Look-alike character + digits
+https://archive.news-center.test/reports/2025/annual/summary/,legitimate,Long URL path
+https://calendar.events-team.test/2026/12/27/weekly-schedule/,legitimate,Hyphen + digits + long path

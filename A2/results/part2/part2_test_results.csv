@@ -1,0 +1,5 @@
+Subset,N,Anomalies,Model,Threshold,PR-AUC,F1,FPR,TP/FP/FN/TN
+All test blocks,22500,659,Count Baseline (LR),0.9573,0.9859,0.9827,0.0008,654/18/5/21823
+All test blocks,22500,659,GRU,0.9395,0.991,0.9815,0.0001,638/3/21/21838
+Unseen sequences,858,167,Count Baseline (LR),0.9573,0.9389,0.9477,0.0203,163/14/4/677
+Unseen sequences,858,167,GRU,0.9395,0.9683,0.9474,0.0043,153/3/14/688
